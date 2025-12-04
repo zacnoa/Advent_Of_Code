@@ -1,6 +1,8 @@
 package main;
 
 import Challenges.DayOne;
+import Challenges.DayThree;
+import Challenges.DayTwo;
 
 import java.util.Scanner;
 
@@ -9,7 +11,7 @@ public class Main{
 
         Scanner sc = new Scanner(System.in);
 
-        DayOne.dayOne(sc);
+        DayThree.dayThree(sc);
 
     }
 }
